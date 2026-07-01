@@ -15,14 +15,14 @@ A lightweight, dependency-free Python library for evaluating, composing, integra
 ## 📥 Installation
 
 ```bash
-pip install piecewise-functions
+pip install git+https://github.com/agentlans/piecewise-functions.git
 
 ```
 
 For plotting capabilities:
 
 ```bash
-pip install "piecewise-functions[plot]"
+pip install "piecewise-functions[plot] @ git+https://github.com/agentlans/piecewise-functions.git"
 
 ```
 
