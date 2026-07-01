@@ -7,7 +7,7 @@ A lightweight, dependency-free Python library for evaluating, composing, integra
 * **Robust Math:** Full support for Piecewise Constant and Piecewise Linear functions.
 * **High Performance:** Optimized for both scalar and batched evaluations.
 * **Calculus Ready:** Compute exact antiderivatives for piecewise constant functions.
-* **Flexible Composition:** Compose multiple functions using standard operations (sum, max, etc.) or standard functional composition ($f(g(x))$).
+* **Flexible Composition:** Compose multiple functions using standard operations (sum, max, etc.) or standard functional composition ( $f(g(x))$ ).
 * **Intuitive Solving:** Solve inverse lookups ($f(x) = y$) efficiently.
 * **Visuals:** Optional Matplotlib support for publication-quality plotting.
 * **Lightweight:** Zero mandatory dependencies; pure Python.
